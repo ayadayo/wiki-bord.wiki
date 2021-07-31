@@ -33,7 +33,7 @@
   - 更新履歴
 
 ## デザインカンプ
-https://xd.adobe.com/view/81c2514e-b7a8-4635-8164-ab9ea0e80ca0-d491/
+https://xd.adobe.com/view/81c2514e-b7a8-4635-8164-ab9ea0e80ca0-d491/grid
 
 ## ■メモ
 ## 基本の形  
